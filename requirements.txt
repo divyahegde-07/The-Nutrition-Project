@@ -1,0 +1,11 @@
+langgraph
+langchain
+langchain-openai
+mysql-connector-python
+python-dotenv
+fastmcp
+mcp
+openai
+langchain_openai
+langchain_community
+langchain_core
